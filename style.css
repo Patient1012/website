@@ -569,15 +569,13 @@ div#cgit header h1 {
 	display: flex;
 }
 
-/* Navigation sidebar - fixed/sticky like ziglang.org */
+/* Navigation sidebar - sticky like ziglang.org */
 #navigation {
 	width: var(--nav-width);
-	position: fixed;
+	position: sticky;
 	top: 150px;
 	left: 0;
-	bottom: 0;
 	overflow: auto;
-	background: #3c3836;
 	border-right: 1px solid #504945;
 	padding: 1em var(--nav-margin-l);
 }
