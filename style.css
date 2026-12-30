@@ -540,9 +540,14 @@ body {
    Drift language documentation layout
    -------------------------------------------------------------- */
 
+:root {
+	--nav-width: 24em;
+	--nav-margin-l: 1em;
+}
+
 /* Page header inside cgit */
 div#cgit > header {
-	margin: 1em 0;
+	margin: 0 0 1em 0;
 }
 
 div#cgit header h1 {
@@ -551,25 +556,23 @@ div#cgit header h1 {
 	color: #fbf1c7;
 }
 
-/* Main two-column documentation wrapper */
+/* Main documentation wrapper */
 #main-wrapper {
 	display: flex;
-	gap: 2em;
-	margin-top: 1em;
-	padding: 0 1em;
-	max-width: 1200px;
-	margin-left: auto;
-	margin-right: auto;
 }
 
-/* Navigation sidebar */
+/* Navigation sidebar - fixed/sticky like ziglang.org */
 #navigation {
-	flex: 0 0 260px;
-	min-width: 220px;
+	width: var(--nav-width);
+	position: fixed;
+	top: 0;
+	left: 0;
+	bottom: 0;
+	height: 100vh;
+	overflow: auto;
 	background: #3c3836;
-	border: 1px solid #504945;
-	border-radius: 4px;
-	padding: 1em;
+	border-right: 1px solid #504945;
+	padding: 1em var(--nav-margin-l);
 }
 
 #navigation nav {
@@ -611,8 +614,7 @@ div#cgit header h1 {
 
 /* Contents area */
 #contents-wrapper {
-	flex: 1;
-	min-width: 0;
+	margin-left: calc(var(--nav-width) + var(--nav-margin-l));
 	padding: 1em;
 }
 
@@ -639,6 +641,11 @@ div#cgit header h1 {
 	margin-left: 0.6em;
 	text-decoration: none;
 	vertical-align: middle;
+	visibility: hidden;
+}
+
+#contents h2:hover .hdr {
+	visibility: visible;
 }
 
 #contents h2 .hdr:hover {
@@ -725,9 +732,20 @@ div#cgit header h1 {
 	}
 
 	#navigation {
-		flex: none;
-		width: 100%;
-		min-width: auto;
+		position: static;
+		width: auto;
+		height: auto;
+		min-height: auto;
+		background: #3c3836;
+		border-right: none;
+		border: 1px solid #504945;
+		border-radius: 4px;
+		margin-bottom: 1em;
+	}
+
+	#contents-wrapper {
+		margin-left: 0;
+		padding: 1em 0.5em;
 	}
 
 	#contents {
