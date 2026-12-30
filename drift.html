@@ -37,131 +37,154 @@
 		<header>
 			<h1>Drift Language Reference</h1>
 		</header>
-			<div id="navigation">
-				<nav aria-labelledby="table-of-contents">
-					<h2 id="table-of-contents">Table of Contents</h2>
-					<ul>
-						<li><a href="#Introduction">Introduction</a></li>
-						<li><a href="#Zig-Standard-Library">Zig Standard Library</a></li>
-						<li><a href="#Hello-World">Hello World</a></li>
-						<li><a href="#Comments">Comments</a>
-						<li><a href="#Values">Values</a>
-								<ul><a href=""
-						</li>
-					</ul>
-				</nav>
-			</div>
+		<div id="navigation">
+			<nav aria-labelledby="table-of-contents">
+				<h2 id="table-of-contents">Table of Contents</h2>
+				<ul>
+					<li><a href="#Introduction">Introduction</a></li>
+					<ul><a href="#Hello-World">Hello World</a></ul>
+					<li><a href="#Comments">Comments</a>
+					<li><a href="#Types">Types</a>
+						<ul><a href="Primitive Types"> Primitve Types</a></ul>
+					<li><a href="#Values">Values</a>
+						<ul><a href="Primitive Values"> Primitve Values</a></ul>
+					</li>
+					<li><a href="#Declarartion">Declaration</a>
+						<ul><a href="Structs"> Structs</a></ul>
+						<ul><a href="Enums"> Enums</a></ul>
+					<li><a href="#Statements">Comments</a>
+						<ul><a href="If"> If</a></ul>
+						<ul><a href="Elif"> Elif</a></ul>
+						<ul><a href="Else"> Else</a></ul>
+					<li><a href="#Operators"> Operators</a>
+						<ul><a href="Comparsion"> Comparsion</a></ul>
+						<ul><a href="Arithemetic"> Arithemtic</a></ul>
+						<ul><a href="Logical"> Logical</a></ul>
+				</ul>
+			</nav>
+		</div>
 		<div id="main-wrapper">
-				<div id="contents-wrapper">
-					<main id="contents">
-						<h2 id="Introduction"><a href="#toc-Introduction">Introduction</a> <a class="hdr"
-								href="#Introduction">§</a></h2>
-						<p>
-							Drift is a ... </p>
-						<dl>
-							<dt>Robust</dt>
-							<dd>Behavior is correct even for edge cases such as out of memory.</dd>
-							<dt>Optimal</dt>
-							<dd>Write programs the best way they can behave and perform.</dd>
-							<dt>Reusable</dt>
-							<dd>The same code works in many environments which have different
-								constraints.</dd>
-							<dt>Maintainable</dt>
-							<dd>Precisely communicate intent to the compiler and
-								other programmers. The language imposes a low overhead to reading code and is
-								resilient to changing requirements and environments.</dd>
-						</dl>
-						<p>
-							Often the most efficient way to learn something new is to see examples, so
-							this documentation shows how to use each of Zig's features. It is
-							all on one page so you can search with your browser's search tool.
-						</p>
-						<p>
-							The code samples in this document are compiled and tested as part of the main test
-							suite of Zig.
-						</p>
-						<p>
-							This HTML document depends on no external files, so you can use it offline.
-						</p>
+			<div id="contents-wrapper">
+				<main id="contents">
+					<h2 id="Introduction"><a href="#toc-Introduction">Introduction</a> <a class="hdr"
+							href="#Introduction">§</a></h2>
+					<p>
+						Drift is a ... </p>
+					<dl>
+						<dt>Robust</dt>
+						<dd>Behavior is correct even for edge cases such as out of memory.</dd>
+						<dt>Optimal</dt>
+						<dd>Write programs the best way they can behave and perform.</dd>
+						<dt>Reusable</dt>
+						<dd>The same code works in many environments which have different
+							constraints.</dd>
+						<dt>Maintainable</dt>
+						<dd>Precisely communicate intent to the compiler and
+							other programmers. The language imposes a low overhead to reading code and is
+							resilient to changing requirements and environments.</dd>
+					</dl>
+					<p>
+						Often the most efficient way to learn something new is to see examples, so
+						this documentation shows how to use each of Zig's features. It is
+						all on one page so you can search with your browser's search tool.
+					</p>
+					<p>
+						The code samples in this document are compiled and tested as part of the main test
+						suite of Zig.
+					</p>
+					<p>
+						This HTML document depends on no external files, so you can use it offline.
+					</p>
 
-						<h2 id="Zig-Standard-Library"><a href="#toc-Zig-Standard-Library">Zig Standard
-								Library</a> <a class="hdr" href="#Zig-Standard-Library">§</a></h2>
+					<h2 id="Zig-Standard-Library"><a href="#toc-Zig-Standard-Library">Zig Standard
+							Library</a> <a class="hdr" href="#Zig-Standard-Library">§</a></h2>
 
-						<h2 id="Hello-World"><a href="#toc-Hello-World">Hello World</a> <a class="hdr"
-								href="#Hello-World">§</a></h2>
-						<div class="code-box" data-lang="c">
-							<div class="code-header">
-								<span class="language">c</span>
-								<button class="copy-btn" title="Copy to clipboard">Copy</button>
-							</div>
-							<div class="code-body">
-								<pre><code>import("std.io");
+					<h2 id="Hello-World"><a href="#toc-Hello-World">Hello World</a> <a class="hdr"
+							href="#Hello-World">§</a></h2>
+					<div class="code-box" data-lang="c">
+						<div class="code-header">
+							<span class="language">c</span>
+							<button class="copy-btn" title="Copy to clipboard">Copy</button>
+						</div>
+						<div class="code-body">
+							<pre><code>import("std.io");
 
 void main() {
 	io.println("Hello, World!");
 }
 </code></pre>
-							</div>
 						</div>
+					</div>
 
-						<h2 id="Comments"><a href="#toc-Comments">Comments</a> <a class="hdr" href="#Comments">§</a>
-						</h2>
-						<p>
-							Comments are ignored by the compiler and are used to document code.
-						</p>
-						<div class="code-box" data-lang="c">
-							<div class="code-header">
-								<span class="language">c</span>
-								<button class="copy-btn" title="Copy to clipboard">Copy</button>
-							</div>
-							<div class="code-body">
-								<pre><code>// This is a single-line comment.
+					<h2 id="Comments"><a href="#toc-Comments">Comments</a> <a class="hdr" href="#Comments">§</a>
+					</h2>
+					<p>
+						Comments are ignored by the compiler and are used to document code.
+					</p>
+					<div class="code-box" data-lang="c">
+						<div class="code-header">
+							<span class="language">c</span>
+							<button class="copy-btn" title="Copy to clipboard">Copy</button>
+						</div>
+						<div class="code-body">
+							<pre><code>// This is a single-line comment.
 
 /* This is a
-multi-line comment. */
+	multi-line comment. */
 </code></pre>
-							</div>
 						</div>
+					</div>
+					<h2 id="Types"><a href="#toc-Types">Values</a> <a class="hdr" href="#Types">§</a>
+					</h2>
+					<h3 id="Primitve Types"><a href="#toc-Primtitive-Types">Primitive Types</a> <a class="hdr"
+							href="#Primitive Types">§</a>
+					</h3>
 
-					</main>
-				</div>
+					<h2 id="Values"><a href="#toc-Values">Values</a> <a class="hdr" href="#Values">§</a>
+					</h2>
+					<h3 id="Primitve Values"><a href="#toc-Primtitive-Values">Primitive Values</a> <a class="hdr"
+							href="#Primitive Values">§</a>
+					</h3>
+				</main>
+			</div>
 		</div>
 	</div>
 
-<script>
-	document.querySelectorAll('.code-box pre code').forEach(function(block) {
-		var lines = block.textContent.split('\n');
-		if (lines.length && lines[0] === '') {
-			lines.shift();
-		}
-		if (lines.length && lines[lines.length - 1] === '') {
-			lines.pop();
-		}
-		var numbers = lines.map(function(_, i) {
-			return i + 1;
-		}).join('\n');
+	<script>
+		document.querySelectorAll('.code-box pre code').forEach(function (block) {
+			var lines = block.textContent.split('\n');
+			if (lines.length && lines[0] === '') {
+				lines.shift();
+			}
+			if (lines.length && lines[lines.length - 1] === '') {
+				lines.pop();
+			}
+			var numbers = lines.map(function (_, i) {
+				return i + 1;
+			}).join('\n');
 
-		var pre = block.parentElement;
-		var body = pre.parentElement;
-		var gutter = document.createElement('div');
-		gutter.className = 'line-numbers';
-		gutter.textContent = numbers;
-		body.insertBefore(gutter, pre);
+			var pre = block.parentElement;
+			var body = pre.parentElement;
+			var gutter = document.createElement('div');
+			gutter.className = 'line-numbers';
+			gutter.textContent = numbers;
+			body.insertBefore(gutter, pre);
 
-		var box = pre.closest('.code-box');
-		var btn = box.querySelector('.copy-btn');
-		btn.addEventListener('click', function() {
-			navigator.clipboard.writeText(lines.join('\n')).then(function() {
-				btn.textContent = 'Copied!';
-				btn.classList.add('copied');
-				setTimeout(function() {
-					btn.textContent = 'Copy';
-					btn.classList.remove('copied');
-				}, 1500);
+			var box = pre.closest('.code-box');
+			var btn = box.querySelector('.copy-btn');
+			btn.addEventListener('click', function () {
+				navigator.clipboard.writeText(lines.join('\n')).then(function () {
+					btn.textContent = 'Copied!';
+					btn.classList.add('copied');
+					setTimeout(function () {
+						btn.textContent = 'Copy';
+						btn.classList.remove('copied');
+					}, 1500);
+				});
 			});
 		});
-	});
-</script>
+	</script>
 
 </body>
+
 </html>
