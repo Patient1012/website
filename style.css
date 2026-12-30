@@ -548,6 +548,14 @@ body {
 /* Page header inside cgit */
 div#cgit > header {
 	margin: 0 0 1em 0;
+	position: relative;
+	z-index: 3;
+}
+
+/* Tab navigation bar - keep above the fixed sidebar */
+table.tabs {
+	position: relative;
+	z-index: 3;
 }
 
 div#cgit header h1 {
