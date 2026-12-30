@@ -46,100 +46,122 @@
 						<li><a href="#Zig-Standard-Library">Zig Standard Library</a></li>
 						<li><a href="#Hello-World">Hello World</a></li>
 						<li><a href="#Comments">Comments</a>
-							<ul>
-								<li><a href="#Doc-Comments">Doc Comments</a></li>
-								<li><a href="#Top-Level-Doc-Comments">Top-Level Doc Comments</a></li>
-							</ul>
+						<li><a href="#Values">Values</a>
+								<ul><a href=""
 						</li>
 					</ul>
 				</nav>
 			</div>
-			<div id="contents-wrapper">
-				<main id="contents">
-					<h2 id="Introduction"><a href="#toc-Introduction">Introduction</a> <a class="hdr"
-							href="#Introduction">§</a></h2>
-					<p>
-						<a href="https://ziglang.org">Zig</a> is a general-purpose programming language and
-						toolchain for maintaining
-						<strong>robust</strong>, <strong>optimal</strong>, and <strong>reusable</strong>
-						software.
-					</p>
-					<dl>
-						<dt>Robust</dt>
-						<dd>Behavior is correct even for edge cases such as out of memory.</dd>
-						<dt>Optimal</dt>
-						<dd>Write programs the best way they can behave and perform.</dd>
-						<dt>Reusable</dt>
-						<dd>The same code works in many environments which have different
-							constraints.</dd>
-						<dt>Maintainable</dt>
-						<dd>Precisely communicate intent to the compiler and
-							other programmers. The language imposes a low overhead to reading code and is
-							resilient to changing requirements and environments.</dd>
-					</dl>
-					<p>
-						Often the most efficient way to learn something new is to see examples, so
-						this documentation shows how to use each of Zig's features. It is
-						all on one page so you can search with your browser's search tool.
-					</p>
-					<p>
-						The code samples in this document are compiled and tested as part of the main test
-						suite of Zig.
-					</p>
-					<p>
-						This HTML document depends on no external files, so you can use it offline.
-					</p>
+				<div id="contents-wrapper">
+					<main id="contents">
+						<h2 id="Introduction"><a href="#toc-Introduction">Introduction</a> <a class="hdr"
+								href="#Introduction">§</a></h2>
+						<p>
+							Drift is a ... </p>
+						<dl>
+							<dt>Robust</dt>
+							<dd>Behavior is correct even for edge cases such as out of memory.</dd>
+							<dt>Optimal</dt>
+							<dd>Write programs the best way they can behave and perform.</dd>
+							<dt>Reusable</dt>
+							<dd>The same code works in many environments which have different
+								constraints.</dd>
+							<dt>Maintainable</dt>
+							<dd>Precisely communicate intent to the compiler and
+								other programmers. The language imposes a low overhead to reading code and is
+								resilient to changing requirements and environments.</dd>
+						</dl>
+						<p>
+							Often the most efficient way to learn something new is to see examples, so
+							this documentation shows how to use each of Zig's features. It is
+							all on one page so you can search with your browser's search tool.
+						</p>
+						<p>
+							The code samples in this document are compiled and tested as part of the main test
+							suite of Zig.
+						</p>
+						<p>
+							This HTML document depends on no external files, so you can use it offline.
+						</p>
 
-					<h2 id="Zig-Standard-Library"><a href="#toc-Zig-Standard-Library">Zig Standard
-							Library</a> <a class="hdr" href="#Zig-Standard-Library">§</a></h2>
+						<h2 id="Zig-Standard-Library"><a href="#toc-Zig-Standard-Library">Zig Standard
+								Library</a> <a class="hdr" href="#Zig-Standard-Library">§</a></h2>
 
-					<h2 id="Hello-World"><a href="#toc-Hello-World">Hello World</a> <a class="hdr"
-							href="#Hello-World">§</a></h2>
-					<pre>
-const std = @import("std");
+						<h2 id="Hello-World"><a href="#toc-Hello-World">Hello World</a> <a class="hdr"
+								href="#Hello-World">§</a></h2>
+						<div class="code-box" data-lang="c">
+							<div class="code-header">
+								<span class="language">c</span>
+								<button class="copy-btn" title="Copy to clipboard">Copy</button>
+							</div>
+							<div class="code-body">
+								<pre><code>import("std.io");
 
-pub fn main() !void {
-    std.debug.print("Hello, World!\n", .{});
+void main() {
+	io.println("Hello, World!");
 }
-</pre>
+</code></pre>
+							</div>
+						</div>
 
-					<h2 id="Comments"><a href="#toc-Comments">Comments</a> <a class="hdr"
-							href="#Comments">§</a></h2>
-					<p>
-						Comments are ignored by the compiler and are used to document code.
-					</p>
-					<pre>
-// This is a single-line comment.
+						<h2 id="Comments"><a href="#toc-Comments">Comments</a> <a class="hdr" href="#Comments">§</a>
+						</h2>
+						<p>
+							Comments are ignored by the compiler and are used to document code.
+						</p>
+						<div class="code-box" data-lang="c">
+							<div class="code-header">
+								<span class="language">c</span>
+								<button class="copy-btn" title="Copy to clipboard">Copy</button>
+							</div>
+							<div class="code-body">
+								<pre><code>// This is a single-line comment.
 
 /* This is a
-   multi-line comment. */
-</pre>
+multi-line comment. */
+</code></pre>
+							</div>
+						</div>
 
-					<h2 id="Doc-Comments"><a href="#toc-Doc-Comments">Doc Comments</a> <a class="hdr"
-							href="#Doc-Comments">§</a></h2>
-					<p>
-						Doc comments document the next declaration and are used to generate documentation.
-					</p>
-					<pre>
-/// Adds two integers and returns the result.
-pub fn add(a: i32, b: i32) i32 {
-    return a + b;
-}
-</pre>
-
-					<h2 id="Top-Level-Doc-Comments"><a href="#toc-Top-Level-Doc-Comments">Top-Level Doc
-							Comments</a> <a class="hdr"
-							href="#Top-Level-Doc-Comments">§</a></h2>
-					<p>
-						Top-level doc comments use <code>//!</code> and document the entire file or module.
-					</p>
-					<pre>
-//! This module provides utility functions for working with strings.
-</pre>
-				</main>
-			</div>
+					</main>
+				</div>
 		</div>
 	</div>
-</body>
 
+<script>
+	document.querySelectorAll('.code-box pre code').forEach(function(block) {
+		var lines = block.textContent.split('\n');
+		if (lines.length && lines[0] === '') {
+			lines.shift();
+		}
+		if (lines.length && lines[lines.length - 1] === '') {
+			lines.pop();
+		}
+		var numbers = lines.map(function(_, i) {
+			return i + 1;
+		}).join('\n');
+
+		var pre = block.parentElement;
+		var body = pre.parentElement;
+		var gutter = document.createElement('div');
+		gutter.className = 'line-numbers';
+		gutter.textContent = numbers;
+		body.insertBefore(gutter, pre);
+
+		var box = pre.closest('.code-box');
+		var btn = box.querySelector('.copy-btn');
+		btn.addEventListener('click', function() {
+			navigator.clipboard.writeText(lines.join('\n')).then(function() {
+				btn.textContent = 'Copied!';
+				btn.classList.add('copied');
+				setTimeout(function() {
+					btn.textContent = 'Copy';
+					btn.classList.remove('copied');
+				}, 1500);
+			});
+		});
+	});
+</script>
+
+</body>
 </html>
