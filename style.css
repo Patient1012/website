@@ -780,6 +780,7 @@ div#cgit header h1 {
 	flex-shrink: 0;
 	border-right: 1px solid #504945;
 	min-width: 2.5em;
+	white-space: pre-wrap;
 }
 
 .code-box .code-body pre {
