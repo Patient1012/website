@@ -566,6 +566,10 @@ div#cgit header h1 {
 #navigation {
 	flex: 0 0 260px;
 	min-width: 220px;
+	background: #3c3836;
+	border: 1px solid #504945;
+	border-radius: 4px;
+	padding: 1em;
 }
 
 #navigation nav {
@@ -574,14 +578,42 @@ div#cgit header h1 {
 #table-of-contents {
 	font-size: 1.1em;
 	font-weight: bold;
-	margin-bottom: 1em;
+	margin: 0 0 1em 0;
 	color: #fbf1c7;
+}
+
+#navigation ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+#navigation li {
+	margin-bottom: 0.5em;
+}
+
+#navigation a {
+	color: #ebdbb2;
+	text-decoration: none;
+}
+
+#navigation a:hover {
+	color: #fbf1c7;
+	text-decoration: underline;
+}
+
+#navigation ul ul {
+	margin-top: 0.5em;
+	padding-left: 1em;
+	border-left: 1px solid #504945;
+	margin-left: 0.5em;
 }
 
 /* Contents area */
 #contents-wrapper {
 	flex: 1;
 	min-width: 0;
+	padding: 1em;
 }
 
 #contents {
