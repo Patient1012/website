@@ -565,21 +565,21 @@ div#cgit header h1 {
 	color: #fbf1c7;
 }
 
-/* Main documentation wrapper - clears the fixed sidebar */
+/* Main documentation wrapper - flex layout for sidebar + content */
 #main-wrapper {
-	margin-left: calc(var(--nav-width) + var(--nav-margin-l));
+	display: flex;
 }
 
-/* Navigation sidebar - fixed full height like ziglang.org */
+/* Navigation sidebar - sticky like ziglang.org */
 #navigation {
 	width: var(--nav-width);
 	box-sizing: border-box;
-	position: fixed;
+	position: sticky;
 	top: 0;
-	bottom: 0;
 	overflow: auto;
 	border-right: 1px solid #504945;
 	padding: 1em var(--nav-margin-l);
+	flex-shrink: 0;
 }
 
 #navigation nav {
@@ -621,7 +621,7 @@ div#cgit header h1 {
 
 /* Contents area */
 #contents-wrapper {
-	margin-left: calc(var(--nav-width) + var(--nav-margin-l));
+	flex: 1;
 	padding: 1em;
 }
 
