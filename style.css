@@ -572,6 +572,7 @@ div#cgit header h1 {
 /* Navigation sidebar - sticky like ziglang.org */
 #navigation {
 	width: var(--nav-width);
+	box-sizing: border-box;
 	position: sticky;
 	top: 150px;
 	left: 0;
