@@ -542,7 +542,7 @@ body {
 
 :root {
 	--nav-width: 24em;
-	--nav-margin-l: 1em;
+	--nav-margin-l: 4ch;
 }
 
 /* Page header inside cgit */
