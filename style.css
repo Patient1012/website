@@ -552,77 +552,25 @@ table.tabs {
 	z-index: 3;
 }
 
-/* Page header - aligned with top of navigation sidebar */
-header {
-	grid-column: 2;
-	grid-row: 1;
-	margin: 0 0 1em 0;
-	position: relative;
-	z-index: 3;
-}
-
-
-/* Main documentation wrapper - grid layout for sidebar + content */
+/* Main documentation wrapper - clears the fixed sidebar */
 #main-wrapper {
-	display: grid;
-	grid-template-columns: var(--nav-width) 1fr;
-	grid-template-rows: auto 1fr;
+	margin-left: calc(var(--nav-width) + var(--nav-margin-l));
 }
 
-/* Navigation sidebar - sticky like ziglang.org */
+/* Navigation sidebar - fixed full height like ziglang.org */
 #navigation {
 	width: var(--nav-width);
 	box-sizing: border-box;
-	grid-column: 1;
-	grid-row: 1 / 3;
-	position: sticky;
+	position: fixed;
 	top: 0;
+	bottom: 0;
 	overflow: auto;
 	border-right: 1px solid #504945;
 	padding: 1em var(--nav-margin-l);
 }
 
-#navigation nav {
-}
-
-#table-of-contents {
-	font-size: 1.1em;
-	font-weight: bold;
-	margin: 0 0 1em 0;
-	color: #fbf1c7;
-}
-
-#navigation ul {
-	list-style: none;
-	padding: 0;
-	margin: 0;
-}
-
-#navigation li {
-	margin-bottom: 0.5em;
-}
-
-#navigation a {
-	color: #ebdbb2;
-	text-decoration: none;
-}
-
-#navigation a:hover {
-	color: #fbf1c7;
-	text-decoration: underline;
-}
-
-#navigation ul ul {
-	margin-top: 0.5em;
-	padding-left: 1em;
-	border-left: 1px solid #504945;
-	margin-left: 0.5em;
-}
-
 /* Contents area */
 #contents-wrapper {
-	grid-column: 2;
-	grid-row: 2;
 	padding: 1em;
 }
 
