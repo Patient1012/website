@@ -565,18 +565,18 @@ div#cgit header h1 {
 	color: #fbf1c7;
 }
 
-/* Main documentation wrapper */
+/* Main documentation wrapper - clears the fixed sidebar */
 #main-wrapper {
-	display: flex;
+	margin-left: calc(var(--nav-width) + var(--nav-margin-l));
 }
 
-/* Navigation sidebar - sticky like ziglang.org */
+/* Navigation sidebar - fixed full height like ziglang.org */
 #navigation {
 	width: var(--nav-width);
 	box-sizing: border-box;
-	position: sticky;
+	position: fixed;
 	top: 0;
-	left: 0;
+	bottom: 0;
 	overflow: auto;
 	border-right: 1px solid #504945;
 	padding: 1em var(--nav-margin-l);
