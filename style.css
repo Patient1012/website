@@ -573,10 +573,9 @@ div#cgit header h1 {
 #navigation {
 	width: var(--nav-width);
 	position: fixed;
-	top: 0;
+	top: 150px;
 	left: 0;
 	bottom: 0;
-	height: 100vh;
 	overflow: auto;
 	background: #3c3836;
 	border-right: 1px solid #504945;
