@@ -716,13 +716,14 @@ div#cgit header h1 {
 .code-box {
 	position: relative;
 	background: #1d2021;
-	border: 1px solid #504945;
+	border: 1px solid #665c54;
 	border-radius: 4px;
 	margin: 1em 0;
 	overflow: hidden;
 	font-family: monospace;
 	font-size: 90%;
 	color: #ebdbb2;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
 }
 
 .code-box .code-header {
@@ -731,21 +732,14 @@ div#cgit header h1 {
 	justify-content: space-between;
 	padding: 0.5em 1em;
 	background: #3c3836;
-	border-bottom: 1px solid #504945;
+	border-bottom: 1px solid #665c54;
 	color: #a89984;
 	font-size: 85%;
 }
 
-.code-box .code-header .language {
-	font-weight: bold;
-	text-transform: uppercase;
-	letter-spacing: 0.05em;
-	color: #fbf1c7;
-}
-
 .code-box .code-header .copy-btn {
 	background: transparent;
-	border: 1px solid #504945;
+	border: 1px solid #665c54;
 	color: #a89984;
 	padding: 0.15em 0.6em;
 	border-radius: 2px;
@@ -757,11 +751,7 @@ div#cgit header h1 {
 .code-box .code-header .copy-btn:hover {
 	background: #504945;
 	color: #fbf1c7;
-}
-
-.code-box .code-header .copy-btn.copied {
-	color: #b8bb26;
-	border-color: #b8bb26;
+	border-color: #83a598;
 }
 
 .code-box .code-body {
@@ -778,7 +768,7 @@ div#cgit header h1 {
 	line-height: 1.5;
 	user-select: none;
 	flex-shrink: 0;
-	border-right: 1px solid #504945;
+	border-right: 1px solid #665c54;
 	min-width: 2.5em;
 	white-space: pre-wrap;
 }
@@ -791,6 +781,8 @@ div#cgit header h1 {
 	min-width: 0;
 	line-height: 1.5;
 	white-space: pre;
+	border: none;
+	background: transparent;
 }
 
 .code-box .code-body pre code {
