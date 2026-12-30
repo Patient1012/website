@@ -545,9 +545,10 @@ body {
 	--nav-margin-l: 4ch;
 }
 
-/* Page header inside cgit */
+/* Page header inside cgit - align with content column */
 div#cgit > header {
 	margin: 0 0 1em 0;
+	margin-left: calc(var(--nav-width) + var(--nav-margin-l));
 	position: relative;
 	z-index: 3;
 }
@@ -574,7 +575,7 @@ div#cgit header h1 {
 	width: var(--nav-width);
 	box-sizing: border-box;
 	position: sticky;
-	top: 150px;
+	top: 0;
 	left: 0;
 	overflow: auto;
 	border-right: 1px solid #504945;
