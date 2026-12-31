@@ -679,83 +679,26 @@ table.tabs {
    -------------------------------------------------------------- */
 
 .code-box {
-	position: relative;
-	background: #1d2021;
-	border: 1px solid #665c54;
-	border-radius: 4px;
+	background: #f8f8f8;
+	border: 1px dotted silver;
+	padding-left: 0.3em;
+	padding-right: 0.3em;
 	margin: 1em 0;
-	overflow: hidden;
-	font-family: monospace;
-	font-size: 90%;
-	color: #ebdbb2;
-	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
 }
 
-.code-box .code-header {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	padding: 0.5em 1em;
-	background: #3c3836;
-	border-bottom: 1px solid #665c54;
-	color: #a89984;
-	font-size: 85%;
-}
-
-.code-box .code-header .copy-btn {
+.code-box pre {
 	background: transparent;
-	border: 1px solid #665c54;
-	color: #a89984;
-	padding: 0.15em 0.6em;
-	border-radius: 2px;
-	font-family: inherit;
-	font-size: 85%;
-	cursor: pointer;
-}
-
-.code-box .code-header .copy-btn:hover {
-	background: #504945;
-	color: #fbf1c7;
-	border-color: #83a598;
-}
-
-.code-box .code-body {
-	display: flex;
-	overflow: auto;
-}
-
-.code-box .line-numbers {
-	color: #665c54;
-	text-align: right;
-	padding: 1em 0.75em 1em 0.5em;
-	font-family: monospace;
-	font-size: 90%;
-	line-height: 1.5;
-	user-select: none;
-	flex-shrink: 0;
-	border-right: 1px solid #665c54;
-	min-width: 2.5em;
-	white-space: pre-wrap;
-}
-
-.code-box .code-body pre {
-	margin: 0;
-	padding: 1em 1em 1em 0.75em;
-	overflow: auto;
-	flex: 1;
-	min-width: 0;
-	line-height: 1.5;
-	white-space: pre;
 	border: none;
-	background: transparent;
-}
-
-.code-box .code-body pre code {
-	display: block;
-	color: inherit;
-	background: none;
 	padding: 0;
 	margin: 0;
+}
+
+.code-box pre > code {
+	display: block;
+	overflow: auto;
+	padding: 0.5em;
+	border: 1px solid #eee;
+	line-height: normal;
 }
 
 /* Strong emphasis */
