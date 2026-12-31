@@ -694,7 +694,7 @@ table.tabs {
 	color: #444;
 }
 
-.code-box pre > code {
+.code-box code {
 	display: block;
 	overflow: auto;
 	padding: 0.5em;
