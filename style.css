@@ -683,7 +683,7 @@ table.tabs {
 	border: 1px dotted silver;
 	padding-left: 0.3em;
 	padding-right: 0.3em;
-	margin: 1em 0 0;
+	margin: 0;
 }
 
 #contents .code-box pre {
@@ -703,11 +703,6 @@ table.tabs {
 	padding: 0.5em;
 	border: 1px solid #eee;
 	line-height: normal;
-	margin: 0;
-	background: none;
-}
-	border: 1px solid #eee;
-	line-height: 1.5;
 	margin: 0;
 	background: none;
 }
