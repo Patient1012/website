@@ -686,17 +686,6 @@ table.tabs {
 	margin: 0;
 }
 
-#contents .code-box pre {
-	margin: 0;
-	padding: 0;
-	line-height: 1.5;
-	white-space: pre;
-	border: none;
-	background: transparent;
-	font-family: monospace;
-	font-size: 90%;
-}
-
 .code-box pre > code {
 	display: block;
 	overflow: auto;
