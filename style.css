@@ -686,32 +686,9 @@ table.tabs {
 	margin: 1em 0;
 }
 
-.code-box .code-body {
-	display: flex;
-	overflow: auto;
-}
-
-.code-box .line-numbers {
-	color: #666;
-	text-align: right;
-	padding: 0.5em 0.4em 0.5em 0.2em;
-	font-family: monospace;
-	font-size: 90%;
-	line-height: 1.5;
-	user-select: none;
-	border-right: 1px solid #ddd;
-	white-space: nowrap;
-	width: 2em;
-	min-width: 0;
-	flex-shrink: 0;
-	overflow: hidden;
-}
-
 .code-box pre {
 	margin: 0;
 	padding: 0;
-	flex: 1;
-	min-width: 0;
 	line-height: 1.5;
 	white-space: pre;
 	border: none;
@@ -722,7 +699,13 @@ table.tabs {
 
 .code-box pre > code {
 	display: block;
+	overflow: auto;
 	padding: 0.5em;
+	border: 1px solid #eee;
+	line-height: normal;
+	margin: 0;
+	background: none;
+}
 	border: 1px solid #eee;
 	line-height: 1.5;
 	margin: 0;

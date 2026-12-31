@@ -103,14 +103,12 @@
 					<h2 id="Hello-World"><a href="#toc-Hello-World">Hello World</a> <a class="hdr"
 							href="#Hello-World">§</a></h2>
 					<div class="code-box">
-						<div class="code-body">
-							<pre><code>import("std.io");
+						<pre><code>import("std.io");
 
 void main() {
     io.println("Hello, World!");
 }
 </code></pre>
-						</div>
 					</div>
 
 					<h2 id="Comments"><a href="#toc-Comments">Comments</a> <a class="hdr" href="#Comments">§</a>
@@ -119,13 +117,11 @@ void main() {
 						Comments are ignored by the compiler and are used to document code.
 					</p>
 					<div class="code-box">
-						<div class="code-body">
-							<pre><code>// This is a single-line comment.
+						<pre><code>// This is a single-line comment.
 
 /* This is a
     multi-line comment. */
 </code></pre>
-						</div>
 					</div>
 					<h2 id="Types"><a href="#toc-Types">Values</a> <a class="hdr" href="#Types">§</a>
 					</h2>
@@ -143,28 +139,6 @@ void main() {
 			</div>
 	</div>
 </div>
-	<script>
-		document.querySelectorAll('.code-box pre code').forEach(function (block) {
-			var lines = block.textContent.split('\n');
-			if (lines.length && lines[0] === '') {
-				lines.shift();
-			}
-			if (lines.length && lines[lines.length - 1] === '') {
-				lines.pop();
-			}
-			var numbers = lines.map(function (_, i) {
-				return i + 1;
-			}).join('\n');
-
-			var pre = block.parentElement;
-			var body = pre.parentElement;
-			var gutter = document.createElement('div');
-			gutter.className = 'line-numbers';
-			gutter.textContent = numbers;
-			body.insertBefore(gutter, pre);
-		});
-	</script>
-
 </body>
 
 </html>
