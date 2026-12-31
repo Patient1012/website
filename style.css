@@ -694,7 +694,7 @@ table.tabs {
 	color: #444;
 }
 
-.code-box code {
+#contents .code-box code {
 	display: block;
 	overflow: auto;
 	padding: 0.5em;
@@ -702,6 +702,9 @@ table.tabs {
 	line-height: normal;
 	margin: 0;
 	background: none;
+	white-space: pre;
+	font-family: monospace;
+	font-size: 90%;
 }
 
 /* Strong emphasis */
