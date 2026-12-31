@@ -686,7 +686,7 @@ table.tabs {
 	margin: 1em 0 0;
 }
 
-.code-box pre {
+#contents .code-box pre {
 	margin: 0;
 	padding: 0;
 	line-height: 1.5;
